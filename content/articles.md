@@ -4,6 +4,9 @@ image: images/articles.jpg
 ---
 
 ## 2026
+- **Getting ready for the quantum era: Post-Quantum Hybrid Key Exchange in Strimzi**
+  - Dec 17th, 2026
+  - [Read article](https://strimzi.io/blog/2026/12/17/post-quantum-hybrid-key-exchange-in-strimzi/)
 - **Cruise Control joins the Linux Foundation: what it means for Strimzi**
   - Nov 3rd, 2026
   - [Read article](https://strimzi.io/blog/2026/11/03/cruise-control-joins-linux-foundation/)
