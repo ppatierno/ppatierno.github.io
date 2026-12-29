@@ -34,6 +34,12 @@ theme = 'massively'
     icon = "fa-twitter"
     url = "https://twitter.com/ppatierno"
 
+  [[params.social]]
+    name = "Credly"
+    icon = "fa-award"
+    iconStyle = "solid"
+    url = "https://www.credly.com/users/paolo-patierno"
+
 [menu]
   [[menu.main]]
     name = "Blog"
