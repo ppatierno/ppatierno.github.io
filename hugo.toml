@@ -30,9 +30,9 @@ theme = 'massively'
     url = "https://www.youtube.com/@ppatierno/"
 
   [[params.social]]
-    name = "Twitter"
-    icon = "fa-twitter"
-    url = "https://twitter.com/ppatierno"
+    name = "X"
+    icon = "fa-x-twitter"
+    url = "https://x.com/ppatierno"
 
   [[params.social]]
     name = "Credly"
